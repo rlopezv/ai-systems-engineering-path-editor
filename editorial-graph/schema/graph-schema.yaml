@@ -1,0 +1,29 @@
+node:
+  required:
+    - id
+    - type
+    - title
+    - path
+
+  optional:
+    - section
+    - part
+    - status
+    - practice_category
+    - lab_domain
+    - architecture_domains
+    - stack_layers
+    - lifecycle_phases
+    - uses_terms
+    - related_practices
+    - related_failure_modes
+    - related_labs
+    - related_chapters
+    - implements_practices
+    - source_manuscript
+
+edge:
+  required:
+    - source
+    - relation
+    - target

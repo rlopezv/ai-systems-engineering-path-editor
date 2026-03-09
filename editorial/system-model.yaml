@@ -1,0 +1,24 @@
+architecture_domains:
+  - prompt-systems
+  - retrieval-augmented-systems
+  - tool-systems
+  - workflow-systems
+  - agent-systems
+
+stack_layers:
+  - interaction-layer
+  - application-layer
+  - orchestration-layer
+  - prompt-layer
+  - retrieval-layer
+  - model-layer
+  - data-layer
+  - infrastructure-layer
+
+lifecycle_phases:
+  - design
+  - build
+  - evaluate
+  - deploy
+  - operate
+  - improve

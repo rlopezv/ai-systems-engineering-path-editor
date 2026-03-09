@@ -1,0 +1,24 @@
+content_roots:
+  - handbook
+  - practices
+  - labs
+
+accepted_types:
+  - chapter
+  - section-index
+  - engineering-pattern
+  - decision-guide
+  - failure-mode
+  - playbook
+  - checklist
+  - lab
+
+relations:
+  related_practices: related_to
+  related_failure_modes: affected_by
+  related_labs: supported_by_lab
+  related_chapters: related_to
+  implements_practices: implements
+  uses_terms: uses_term
+  related_terms: uses_term
+  source_manuscript: derived_from
